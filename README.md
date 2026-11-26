@@ -4,3 +4,4 @@
 * merge 
 * branch 
 * commit 
+* switch
