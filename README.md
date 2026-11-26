@@ -1,0 +1,6 @@
+# Git features
+* pull 
+* push 
+* merge 
+* branch 
+* commit 
