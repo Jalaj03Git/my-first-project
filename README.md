@@ -5,3 +5,4 @@
 * branch 
 * commit 
 * switch
+* rebase
